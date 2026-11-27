@@ -11,7 +11,7 @@ int main(void) {
 
     double pi = 3.0;
     int sinal = 1;
-    long long n = 2; /* denominadores iniciais: n * (n + 1) * (n + 2) -> 2 * 3 * 4 */
+    long long n = 2; 
     long long termos = 0;
     double termo;
 
